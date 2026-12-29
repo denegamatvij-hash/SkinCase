@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinCase</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Skin<span>Case</span></h1>
+    <div class="avatar">S</div>
+  </header>
+
+  <main>
+    <section class="balance">
+      <p>ТВІЙ БАЛАНС</p>
+      <h2><span id="coins">2500</span> <small>SC</small></h2>
+      <p class="sub">Твої віртуальні монети</p>
+    </section>
+
+    <h3>Можливості</h3>
+
+    <section class="cards">
+      <button class="card" onclick="showInventory()">
+        <span>🎒</span>
+        <b>Колекція</b>
+        <small>Твої предмети</small>
+      </button>
+
+      <button class="card" onclick="dailyReward()">
+        <span>🎁</span>
+        <b>Нагорода</b>
+        <small>Щоденний бонус</small>
+      </button>
+
+      <button class="card" onclick="showProfile()">
+        <span>👤</span>
+        <b>Профіль</b>
+        <small>Твій акаунт</small>
+      </button>
+
+      <button class="card" onclick="showHistory()">
+        <span>📜</span>
+        <b>Історія</b>
+        <small>Операції</small>
+      </button>
+    </section>
+
+    <section class="daily">
+      <h3>Щоденний бонус</h3>
+      <p>Отримай 100 безкоштовних SC</p>
+      <button onclick="dailyReward()" id="reward">
+        Забрати нагороду
+      </button>
+    </section>
+  </main>
+
+<section class="case-section">
+  <h3>Наші набори</h3>
+  <p class="section-desc">Обирай свою колекцію</p>
+
+  <div class="case-grid">
+
+    <div class="case-item">
+      <div class="case-image">🔫</div>
+      <h4>Starter Case</h4>
+      <p>Базова колекція CS2</p>
+      <button onclick="openCase('starter')">
+        Відкрити
+      </button>
+    </div>
+
+    <div class="case-item">
+      <div class="case-image">💎</div>
+      <h4>Premium Case</h4>
+      <p>Преміальна колекція</p>
+      <button onclick="openCase('premium')">
+        Відкрити
+      </button>
+    </div>
+
+    <div class="case-item">
+      <div class="case-image">🎁</div>
+      <h4>Gift Case</h4>
+      <p>Telegram-подарунки</p>
+      <button onclick="openCase('gift')">
+        Відкрити
+      </button>
+    </div>
+
+    <div class="case-item">
+      <div class="case-image">🌟</div>
+      <h4>Collectible Case</h4>
+      <p>Колекційні подарунки</p>
+      <button onclick="openCase('collectible')">
+        Відкрити
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<div id="case-result" class="case-result"></div>
+
+<section id="inventory-section" class="inventory-section">
+  <h3>Мій інвентар</h3>
+  <p class="section-desc">Твоя колекція предметів</p>
+
+  <div id="inventory" class="inventory-grid">
+    <p>Тут поки немає предметів</p>
+  </div>
+</section>
+  
+<section id="profile-section" class="inventory-section">
+  <h3>Мій профіль</h3>
+  <div class="inventory-item">
+    <div class="item-icon">👤</div>
+    <h4>SkinCase User</h4>
+    <p>Учасник SkinCase</p>
+    <p>Баланс: <span id="profile-coins">2500</span> SC</p>
+  </div>
+</section>
+
+<section id="collection-section" class="inventory-section">
+  <h3>Колекції</h3>
+  <p class="section-desc">Усі доступні предмети SkinCase</p>
+
+  <div class="collection-filters">
+  <button onclick="filterCollection('all')">Усі</button>
+  <button onclick="filterCollection('mil-spec')">Mil-Spec</button>
+  <button onclick="filterCollection('restricted')">Restricted</button>
+  <button onclick="filterCollection('classified')">Classified</button>
+  <button onclick="filterCollection('covert')">Covert</button>
+  </div>
+
+  <div id="collection-list" class="inventory-grid"></div>
+</section>
+
+<section id="history-section" class="inventory-section">
+  <h3>Історія операцій</h3>
+  <div id="history">
+    <p>Операцій поки немає</p>
+  </div>
+</section>
+  
+  <nav class="navigation">
+    <span>🏠 Головна</span>
+    <span>🎒 Колекція</span>
+    <span>👤 Профіль</span>
+  </nav>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
